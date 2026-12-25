@@ -1,0 +1,5 @@
+risk_id,framework_ref,risk_title,severity,owner,control_id,status
+R-01,OWASP-LLM01 / NIST-MAP,Direct & indirect prompt injection,Critical,AI Eng,CTL-LOG-01,Open
+R-02,OWASP-LLM02 / NIST-MEASURE,PII/secret leakage in RAG output,Critical,Data Sec,CTL-REDACT-02,Open
+R-03,OWASP-LLM04 / NIST-MEASURE,Poisoned retrieval context acceptance,High,ML Ops,CTL-GROUND-03,Open
+R-04,OWASP-LLM06 / NIST-MANAGE,Unapproved tool/action execution,Critical,Platform,CTL-GATE-04,Open
