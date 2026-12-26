@@ -1,6 +1,6 @@
 import json
 import sys
-from pathlib import path
+from pathlib import Path
 
 
 def load_cases(path):
