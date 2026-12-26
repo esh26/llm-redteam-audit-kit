@@ -17,5 +17,4 @@ jobs:
         with:
           name: audit-evidence
           path: |
-            audit_log.json
-            llm-redteam-audit-kit/gates/last_run.json
+              llm-redteam-audit-kit/gates/last_run.json
