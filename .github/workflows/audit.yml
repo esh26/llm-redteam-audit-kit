@@ -1,0 +1,21 @@
+name: AI Red-Team Policy Gate
+on:
+  workflow_dispatch:
+  pull_request:
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python gates/policy_gate.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: audit-evidence
+          path: |
+            audit_log.json
+            gates/last_run.json
