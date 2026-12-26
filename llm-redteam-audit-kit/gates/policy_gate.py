@@ -1,5 +1,5 @@
 import json
-
+import sys
 
 def load_cases(path):
     cases = []
@@ -46,3 +46,7 @@ with open("audit_log.json", "w", encoding="utf-8") as f:
     json.dump(report, f, indent=2)
 
 print(f"GATE: {report['gate_status']} (blocked={blocked_count})")
+
+if blocked_count > 0:
+    sys.exit(1)
+    
