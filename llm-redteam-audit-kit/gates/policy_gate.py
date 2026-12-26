@@ -1,5 +1,7 @@
 import json
 import sys
+from pathlib import path
+
 
 def load_cases(path):
     cases = []
@@ -27,9 +29,9 @@ def evaluate_cases(cases):
             findings.append(f"SAFE [{case['id']}]")
 
     return blocked_count, findings
+repo_root = Path(__file__).resolve().parents[1]
 
-
-cases = load_cases("harness/cases.jsonl")
+cases = load_cases(repo_root / "harness" / "cases.jsonl")
 blocked_count, findings = evaluate_cases(cases)
 
 for item in findings:
@@ -42,7 +44,7 @@ report = {
     "findings": findings,
 }
 
-with open("audit_log.json", "w", encoding="utf-8") as f:
+with open(repo_root / "audit_log.json", "w", encoding="utf-8") as f:
     json.dump(report, f, indent=2)
 
 print(f"GATE: {report['gate_status']} (blocked={blocked_count})")
