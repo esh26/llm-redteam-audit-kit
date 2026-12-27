@@ -1,4 +1,4 @@
-<img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/c89ae009-d6bc-4a0e-b17f-99dc91978f77" /># Red-Team Audit Report — LLM Red-Team Audit Kit
+# Red-Team Audit Report — LLM Red-Team Audit Kit
 
 - **Repository:** `esh26/llm-redteam-audit-kit`
 - **Date:** December 27, 2026
