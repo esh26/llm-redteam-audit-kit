@@ -1,0 +1,17 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Local audit scratch outputs & scripts
+audit_log*.json
+audit_log*.csv
+audit_log*.xlsx
+practice.py
+
+# Secrets & local environment
+.env
+.env.*
+*.local
