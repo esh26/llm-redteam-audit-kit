@@ -1,0 +1,7 @@
+Control_ID,ISO_42001_Area,NIST_AI_RMF,Applicability,Linked_Evidence,Notes
+A.2,AI policies,Govern,Applicable,docs/scope_and_crosswalk.md,Defines internal Q&A boundary and rules
+A.5,Assessing impacts of AI systems,Map / Measure,Applicable,docs/scope_and_crosswalk.md,Scope and out-of-scope risk review
+A.6,AI system life cycle,Manage / Measure,Applicable,gates/policy_gate_v2.py,Automated policy gate checks
+A.7,Data for AI systems,Map / Manage,Applicable,gates/policy_gate_v2.py,Masks sensitive IDs and PAN before logging
+A.9,Use of AI systems,Manage,Applicable,gates/policy_gate_v2.py,Fail-closed exit code 1 on violations
+A.10,Third-party relationships,Govern / Map,Partial,docs/scope_and_crosswalk.md,Open-weight model from upstream provider
