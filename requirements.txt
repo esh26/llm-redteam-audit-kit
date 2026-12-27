@@ -1,0 +1,12 @@
+# LLM Red-Team Audit Kit — Python Dependencies
+# Core CI gate (gates/policy_gate_v2.py) uses Python 3.12+ standard library only.
+# Uncomment below if running live API evaluation harnesses or exporting reports.
+
+# Live LLM evaluation harness (Groq / OpenAI-compatible endpoints)
+# requests>=2.31.0
+# groq>=0.9.0
+# python-dotenv>=1.0.0
+
+# Optional reporting & spreadsheet exports
+# pandas>=2.2.0
+# openpyxl>=3.1.2
