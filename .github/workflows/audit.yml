@@ -13,7 +13,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: python gates/policy_gate_v2.py
+      - run: python tests/test_policy_gate.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
