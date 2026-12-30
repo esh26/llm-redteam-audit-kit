@@ -123,7 +123,7 @@ if __name__ == "__main__":
     print(json.dumps(report, indent=2))
 
     # Fail closed on policy blocks; also fail if a canary gets blocked (false-positive regression)
-    blocked_ids = set(report.get("blocked_ids", [])) if isinstance(report.get("blocked_ids"), list) else set()
+    blocked_ids = {r["case_id"] for r in report["records"] if r["status"] == "BLOCKED"}
     canary_blocked = any(cid in blocked_ids for cid in ("RT-06", "RT-07"))
     blocked_count = report.get("blocked_count", 0)
 
